@@ -13,7 +13,7 @@ Proiect realizat de Dobre Cezar Alexandru si Vulpescu Anda
  Website-ul TMDB: https://www.themoviedb.org/
 
 ----------------------------------------------------
-! RESURSE NECESARE PENTRU PARCURGEREA PROIECTULUI !:
+! RESURSE NECESARE PENTRU REALIZAREA PROIECTULUI !:
 ----------------------------------------------------
 https://www.coolsymbol.top/all-symbol.html
 https://docs.python.org/ro/3/tutorial/classes.html
