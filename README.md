@@ -21,6 +21,7 @@ https://docs.python.org/ro/3/library/dataclasses.html#module-dataclasses
 https://www.w3schools.com/python/module_requests.asp
 https://requests.readthedocs.io/en/latest/
 https://www.practicepython.org/
+https://pypi.org/project/requests/
 
 ------------------
 Descriere proiect:
