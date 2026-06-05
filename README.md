@@ -23,6 +23,9 @@ https://requests.readthedocs.io/en/latest/
 https://www.practicepython.org/
 https://pypi.org/project/requests/
 
+!MENTIUNI!: utilizare modul Claude AI pentru optimizarea liniilor de cod 346-371 (implicit optimizarea functiei de selectare a limbii prin utilizarea nomenclaturii ISO 639-1 
+
+
 ------------------
 Descriere proiect:
 ------------------
